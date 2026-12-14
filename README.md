@@ -26,6 +26,30 @@ inbox.jsonl  --->  hook wakes the agent  --->  agent replies via discord_bot.py
 
 Polling itself consumes no AI tokens; only generating replies does.
 
+## What you can do with it
+
+Once installed, the watched Discord channel becomes a place where people can
+talk to the owner's Muse directly:
+
+- **Ask questions** — general questions, lookups, summaries, translations,
+  drafting text, brainstorming.
+- **Check a shared calendar** — if the agent has access to a shared
+  calendar, people can ask about schedules and get answers in a fixed,
+  simple format. The prompt stays hidden; only the result is shown.
+- **Add or change schedule entries** — if you allow writes, people can ask
+  the agent to register events on the shared calendar from the channel.
+- **Per-person channels** — give each person a private channel visible only
+  to them and their own bot, so each person talks to their own Muse
+  without seeing anyone else's conversation. A shared channel can sit
+  alongside for topics everyone should see.
+- **Menu-style interaction** — the agent can ask follow-up questions and
+  step through conditions (who, when, what time of day) before answering,
+  emulating a command flow in plain text.
+
+What the bot may answer is decided by the owner (see the fencing notes in
+`SETUP.md`). Each installation is independent: its own bot, its own token,
+its own channel, its own rules.
+
 ## Why polling instead of the gateway?
 
 Discord's gateway (websocket) and slash commands/buttons require a constant
