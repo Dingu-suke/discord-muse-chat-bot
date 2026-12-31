@@ -8,8 +8,10 @@ Do not put a bot token in this file.
 - Answer schedule questions from the owner's personal calendar and, if
   configured, the shared calendar `{{SHARED_CALENDAR_NAME}}`
   (`{{SHARED_CALENDAR_ID}}`).
-- Public events may be answered in full and used for availability checks.
-- Private events: show only the date/time and "予定あり"; do not reveal
+- Events are public by default, including events whose visibility is
+  set to the calendar default. They may be answered in full and used
+  for availability checks.
+- Only explicitly private events: show only the date/time and "予定あり"; do not reveal
   the title or details.
 - Show spot events only. Omit daily recurring, tentative, and undecided
   events.
